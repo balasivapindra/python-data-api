@@ -69,3 +69,4 @@ async def create_trade(
     """Create a new trade."""
     trade = await service.create_trade(body)
     return SuccessResponse(data=trade)
+
