@@ -55,3 +55,4 @@ def _error_callback(error: KafkaError) -> None:
 def _stats_callback(stats_json: str) -> None:
     """Handle periodic Kafka statistics."""
     logger.debug("kafka_consumer_stats", stats=stats_json[:500])
+
