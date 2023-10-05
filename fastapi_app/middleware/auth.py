@@ -73,3 +73,4 @@ class AuthMiddleware(BaseHTTPMiddleware):
             return jwt.decode(token, self._secret_key, algorithms=[self._algorithm])
         except JWTError:
             return None
+
