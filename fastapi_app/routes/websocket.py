@@ -72,3 +72,4 @@ async def trades_websocket(websocket: WebSocket) -> None:
     finally:
         _connected_clients.discard(websocket)
         logger.info("websocket_client_removed", total_clients=len(_connected_clients))
+
