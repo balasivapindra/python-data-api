@@ -58,3 +58,4 @@ def create_app(config_override: dict[str, Any] | None = None) -> Flask:
         return jsonify({"error": "Internal server error"}), 500
 
     return app
+
